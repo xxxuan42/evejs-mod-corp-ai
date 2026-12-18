@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-corp-ai/releases/download/v0.3.2/corp-ai-0.3.2.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-corp-ai/releases/download/v0.3.3/corp-ai-0.3.3.zip"
     }
   ],
   "evejsVersions": [
@@ -31,12 +31,12 @@
   ],
   "repo": "https://github.com/xxxuan42/evejs-mod-corp-ai",
   "requiresRestart": true,
-  "sha256": "81b17e2817b7c445de72529ef776d1a6ecc5505611d53188b33ad0be2488480b",
-  "sizeBytes": 87803,
+  "sha256": "c60400a6f63eb38c14c13b340fb7b559caea3893ea7170970ba08c1084dac33e",
+  "sizeBytes": 91930,
   "tags": [
     "采矿",
     "月矿",
     "舰队"
   ],
-  "version": "0.3.2"
+  "version": "0.3.3"
 }
