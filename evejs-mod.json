@@ -14,29 +14,29 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-corp-ai/releases/download/v0.3.3/corp-ai-0.3.3.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-corp-ai/releases/download/v0.4.0/corp-ai-0.4.0.zip"
     }
   ],
   "evejsVersions": [
-    "261130.2",
-    "261126.2"
+    "261223.2",
+    "261130.2"
   ],
   "featured": false,
   "highlights": [],
   "history": [],
   "id": "corp-ai",
-  "publishedAt": "2026-12-18",
+  "publishedAt": "2026-12-25",
   "readme": [
-    "- 五个源码补丁（注入总线 `__evejsMods.register`，MOD_AUTHORING.md 附录 G）：\n  1. `moonMiningSpaceRuntime.js`：包装 `createFieldFromExtraction` 发出碎裂事件；\n  2. `miningNpcOperations.js`：导出内部函数供模组复用；\n  3. `contractRuntimeState.js`：导出 `createContract` 供模组以指定角色签发；\n  4. `charService.js`：导出角色自动创建与按名查找（\"军团AI\"发行人角色，无需玩家建号）；\n  5. `npcData.js`：向 `npcProfiles` / `npcLoadouts` 注入 `corp_ai_rorqual`（长须鲸级 28352）与 `corp_ai_orca`（逆戟鲸级 28606），\n     含开采先锋/工业核心/月矿压缩器装配。\n- 全部参数配置化；停用模组并重启服务端即恢复原版行为。"
+    "- 五个源码补丁（注入总线 `__evejsMods.register`，MOD_AUTHORING.md 附录 G）：\n  1. `moonMiningSpaceRuntime.js`：包装 `createFieldFromExtraction` 发出碎裂事件；\n  2. `miningNpcOperations.js`：导出内部函数供模组复用；\n  3. `contractRuntimeState.js`：导出 `createContract` 供模组以指定角色签发；\n  4. `charService.js`：导出角色自动创建与按名查找（\"军团AI\"发行人角色，无需玩家建号）；\n  5. `npcData.js`：向 `npcProfiles` / `npcLoadouts` 注入 `corp_ai_rorqual`（长须鲸级 28352）与 `corp_ai_orca`（逆戟鲸级 28606），\n     含开采先锋/工业核心/月矿压缩器装配。\n- 全部参数配置化；停用模组并重启服务端即恢复原版行为。\n- 261223.2 起单份合同物品列表上限 500 项：模组在正常签发与遗留矿石补发时会自动按 500 项分批开合同\n  （单批时行为与旧版一致，261130.2 同样兼容）。"
   ],
   "repo": "https://github.com/xxxuan42/evejs-mod-corp-ai",
   "requiresRestart": true,
-  "sha256": "c60400a6f63eb38c14c13b340fb7b559caea3893ea7170970ba08c1084dac33e",
-  "sizeBytes": 91930,
+  "sha256": "8a255a32e9f9463748f0bc0044831e126480517416c8e55a88be638b31aaccfe",
+  "sizeBytes": 93027,
   "tags": [
     "采矿",
     "月矿",
     "舰队"
   ],
-  "version": "0.3.3"
+  "version": "0.4.0"
 }
